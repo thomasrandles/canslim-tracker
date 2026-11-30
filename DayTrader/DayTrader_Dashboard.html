@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="refresh" content="120">
-<title>DayTrader Scanner — 2026-11-30 13:00</title>
+<title>DayTrader Scanner — 2026-11-30 14:00</title>
 <style>
   /* Dark is the default look here, so it lives on bare :root. The viewer has
      THREE states: an explicit choice stamps data-theme, and the default
@@ -166,7 +166,7 @@
 <header>
   <h1>📈 <span>DayTrader</span> Scanner</h1>
   <div class="hdr-right">
-    <div class="time-badge">2026-11-30 13:00 local &bull; 07:00 ET</div>
+    <div class="time-badge">2026-11-30 14:00 local &bull; 08:00 ET</div>
     <button class="theme-btn" onclick="toggleTheme()" aria-label="Switch between light and dark">Theme</button>
   </div>
 </header>
@@ -183,11 +183,11 @@
 </div>
 
 <div class="tabs">
-  <button class='tab-btn active' onclick='showTab("premarket")'>🌙 Pre-Market Gaps<br><small>7–9 AM ET</small><br><small class='cet'>14:00 CET</small></button><button class='tab-btn ' onclick='showTab("opening")'>🔔 Opening Bell <span class='tab-badge'>18 A+</span><br><small>9:35 AM ET</small><br><small class='cet'>15:35 CET</small></button><button class='tab-btn ' onclick='showTab("midday")'>☀️ Mid-Day Squeeze <span class='tab-badge'>75 A+</span><br><small>1:30 PM ET</small><br><small class='cet'>19:30 CET</small></button><button class='tab-btn ' onclick='showTab("powerhour")'>⚡ Power Hour Momentum <span class='tab-badge'>1 A+</span><br><small>3:00 PM ET</small><br><small class='cet'>21:00 CET</small></button>
+  <button class='tab-btn active' onclick='showTab("premarket")'>🌙 Pre-Market Gaps <span class='tab-badge'>1 A+</span><br><small>7–9 AM ET</small><br><small class='cet'>14:00 CET</small></button><button class='tab-btn ' onclick='showTab("opening")'>🔔 Opening Bell <span class='tab-badge'>18 A+</span><br><small>9:35 AM ET</small><br><small class='cet'>15:35 CET</small></button><button class='tab-btn ' onclick='showTab("midday")'>☀️ Mid-Day Squeeze <span class='tab-badge'>75 A+</span><br><small>1:30 PM ET</small><br><small class='cet'>19:30 CET</small></button><button class='tab-btn ' onclick='showTab("powerhour")'>⚡ Power Hour Momentum <span class='tab-badge'>1 A+</span><br><small>3:00 PM ET</small><br><small class='cet'>21:00 CET</small></button>
 </div>
 
 <div id='tab-premarket' class='tab-panel active'>
-    <div class='cn-wrap'><div class='cn-head'>Sector concentration<span class='cn-sub'>among the 2 names graded A+ or A &mdash; 100 B/C rows excluded</span></div><div class='cn-row cn-hdr'><span class='cn-name'>Sector or ETF exposure</span><span class='cn-track'></span><span class='cn-pct'>Share</span><span class='cn-n'>Names</span></div><div class='cn-row cn-hot'><span class='cn-name'>Technology Services</span><span class='cn-track'><span class='cn-bar' style='width:50%'></span></span><span class='cn-pct'>50%</span><span class='cn-n'>1</span></div><div class='cn-row cn-hot'><span class='cn-name'>Health Technology</span><span class='cn-track'><span class='cn-bar' style='width:50%'></span></span><span class='cn-pct'>50%</span><span class='cn-n'>1</span></div><div class='cn-note'>Technology Services is 50% of the graded names (1 of 2) — likely one catalyst rather than 1 independent setups.</div></div>
+    <div class='cn-wrap'><div class='cn-head'>Sector concentration<span class='cn-sub'>among the 7 names graded A+ or A &mdash; 102 B/C rows excluded</span></div><div class='cn-row cn-hdr'><span class='cn-name'>Sector or ETF exposure</span><span class='cn-track'></span><span class='cn-pct'>Share</span><span class='cn-n'>Names</span></div><div class='cn-row cn-hot'><span class='cn-name'>Health Technology</span><span class='cn-track'><span class='cn-bar' style='width:86%'></span></span><span class='cn-pct'>86%</span><span class='cn-n'>6</span></div><div class='cn-row'><span class='cn-name'>Technology Services</span><span class='cn-track'><span class='cn-bar' style='width:14%'></span></span><span class='cn-pct'>14%</span><span class='cn-n'>1</span></div><div class='cn-note'>Health Technology is 86% of the graded names (6 of 7) — likely one catalyst rather than 6 independent setups.</div></div>
     <table>
       <thead>
         <tr>
@@ -197,20 +197,68 @@
         </tr>
       </thead>
       <tbody>
+        <tr class='row-aplus'>
+          <td><span class='grade-badge grade-aplus'>A+</span></td>
+          <td><a href='https://www.tradingview.com/chart/?symbol=SMMT' target='_blank' class='ticker-link'>SMMT</a></td>
+          <td class='co-cell' title="Summit Therapeutics Inc.">Summit Therapeutics Inc.</td>
+          <td class='sec-cell'>Health Technology</td>
+          <td>$18.35</td>
+          
+              <td>+72.7%</td>
+              <td>0.9×</td>
+              <td>1,499,471</td>
+              <td><span class='badge badge-long' title="confirmed — TV +80.7%">✓</span></td>
+              <td><span class='badge badge-long'>LONG</span></td>
+            
+          <td><div class='tags'><span class='tag'>Huge gap 72.6%</span><span class='tag'>Near 52w high (+2.9%)</span></div></td>
+        </tr>
+        
         <tr class='row-a'>
           <td><span class='grade-badge grade-a'>A</span></td>
           <td><a href='https://www.tradingview.com/chart/?symbol=AMOD' target='_blank' class='ticker-link'>AMOD</a></td>
           <td class='co-cell' title="Alpha Modus Holdings, Inc.">Alpha Modus Holdings, Inc.</td>
           <td class='sec-cell'>Technology Services</td>
-          <td>$0.73</td>
+          <td>$0.71</td>
           
-              <td>-28.2%</td>
-              <td>2.1×</td>
-              <td>335,590</td>
-              <td><span class='badge badge-long' title="confirmed — TV -28.7%">✓</span></td>
+              <td>-30.4%</td>
+              <td>3.0×</td>
+              <td>474,249</td>
+              <td><span class='badge badge-long' title="confirmed — TV -31.4%">✓</span></td>
               <td><span class='badge badge-short'>SHORT</span></td>
             
-          <td><div class='tags'><span class='tag'>Huge gap 28.2%</span><span class='tag'>PM RVOL 2.1x</span></div></td>
+          <td><div class='tags'><span class='tag'>Huge gap 30.4%</span><span class='tag'>PM RVOL 3.0x</span></div></td>
+        </tr>
+        
+        <tr class='row-a'>
+          <td><span class='grade-badge grade-a'>A</span></td>
+          <td><a href='https://www.tradingview.com/chart/?symbol=BNTX' target='_blank' class='ticker-link'>BNTX</a></td>
+          <td class='co-cell' title="BioNTech SE">BioNTech SE</td>
+          <td class='sec-cell'>Health Technology</td>
+          <td>$95.41</td>
+          
+              <td>+7.6%</td>
+              <td>0.2×</td>
+              <td>48,251</td>
+              <td><span class='badge badge-long' title="confirmed — TV +7.2%">✓</span></td>
+              <td><span class='badge badge-long'>LONG</span></td>
+            
+          <td><div class='tags'><span class='tag'>Strong gap 7.6%</span><span class='tag'>Near 52w high (+5.2%)</span></div></td>
+        </tr>
+        
+        <tr class='row-a'>
+          <td><span class='grade-badge grade-a'>A</span></td>
+          <td><a href='https://www.tradingview.com/chart/?symbol=CADL' target='_blank' class='ticker-link'>CADL</a></td>
+          <td class='co-cell' title="Candel Therapeutics, Inc.">Candel Therapeutics, Inc.</td>
+          <td class='sec-cell'>Health Technology</td>
+          <td>$3.35</td>
+          
+              <td>-44.2%</td>
+              <td>1.1×</td>
+              <td>409,421</td>
+              <td><span class='badge badge-long' title="confirmed — TV -41.8%">✓</span></td>
+              <td><span class='badge badge-short'>SHORT</span></td>
+            
+          <td><div class='tags'><span class='tag'>Huge gap 44.2%</span><span class='tag'>PM RVOL 1.1x</span></div></td>
         </tr>
         
         <tr class='row-a'>
@@ -218,63 +266,47 @@
           <td><a href='https://www.tradingview.com/chart/?symbol=DBVT' target='_blank' class='ticker-link'>DBVT</a></td>
           <td class='co-cell' title="DBV Technologies S.A.">DBV Technologies S.A.</td>
           <td class='sec-cell'>Health Technology</td>
-          <td>$7.85</td>
+          <td>$8.20</td>
           
-              <td>-24.7%</td>
-              <td>0.2×</td>
-              <td>13,231</td>
-              <td><span class='badge badge-long' title="confirmed — TV -23.4%">✓</span></td>
+              <td>-21.3%</td>
+              <td>0.3×</td>
+              <td>20,137</td>
+              <td><span class='badge badge-long' title="confirmed — TV -22.5%">✓</span></td>
               <td><span class='badge badge-short'>SHORT</span></td>
             
-          <td><div class='tags'><span class='tag'>Huge gap 24.7%</span></div></td>
+          <td><div class='tags'><span class='tag'>Huge gap 21.3%</span></div></td>
         </tr>
         
-        <tr class=''>
-          <td><span class='grade-badge grade-b'>B</span></td>
-          <td><a href='https://www.tradingview.com/chart/?symbol=HRTX' target='_blank' class='ticker-link'>HRTX</a></td>
-          <td class='co-cell' title="Heron Therapeutics, Inc.">Heron Therapeutics, Inc.</td>
+        <tr class='row-a'>
+          <td><span class='grade-badge grade-a'>A</span></td>
+          <td><a href='https://www.tradingview.com/chart/?symbol=MIRM' target='_blank' class='ticker-link'>MIRM</a></td>
+          <td class='co-cell' title="Mirum Pharmaceuticals, Inc.">Mirum Pharmaceuticals, Inc.</td>
           <td class='sec-cell'>Health Technology</td>
-          <td>$0.27</td>
+          <td>$120.00</td>
           
-              <td>-15.6%</td>
+              <td>+9.6%</td>
               <td>0.0×</td>
-              <td>1,143</td>
-              <td><span class='badge badge-short' title="fading — TV -3.6% vs -15.6%">✗</span></td>
-              <td><span class='badge badge-short'>SHORT</span></td>
-            
-          <td><div class='tags'><span class='tag'>Huge gap 15.6%</span></div></td>
-        </tr>
-        
-        <tr class=''>
-          <td><span class='grade-badge grade-b'>B</span></td>
-          <td><a href='https://www.tradingview.com/chart/?symbol=POM' target='_blank' class='ticker-link'>POM</a></td>
-          <td class='co-cell' title="POMDOCTOR LIMITED">POMDOCTOR LIMITED</td>
-          <td class='sec-cell'>Distribution Services</td>
-          <td>$2.35</td>
-          
-              <td>-24.7%</td>
-              <td>0.6×</td>
-              <td>379,775</td>
-              <td><span class='badge badge-long' title="confirmed — TV -24.0%">✓</span></td>
-              <td><span class='badge badge-short'>SHORT</span></td>
-            
-          <td><div class='tags'><span class='tag'>Huge gap 24.7%</span></div></td>
-        </tr>
-        
-        <tr class=''>
-          <td><span class='grade-badge grade-b'>B</span></td>
-          <td><a href='https://www.tradingview.com/chart/?symbol=ASX' target='_blank' class='ticker-link'>ASX</a></td>
-          <td class='co-cell' title="ASE Technology Holding Co., Ltd.">ASE Technology Holding Co., Ltd.</td>
-          <td class='sec-cell'>Electronic Technology</td>
-          <td>$33.23</td>
-          
-              <td>+6.0%</td>
-              <td>0.0×</td>
-              <td>94,780</td>
-              <td><span class='badge badge-long' title="confirmed — TV +6.3%">✓</span></td>
+              <td>100</td>
+              <td><span class='badge badge-long' title="confirmed — TV +9.6%">✓</span></td>
               <td><span class='badge badge-long'>LONG</span></td>
             
-          <td><div class='tags'><span class='tag'>Strong gap 6.0%</span></div></td>
+          <td><div class='tags'><span class='tag'>Strong gap 9.6%</span><span class='tag'>Near 52w high (+9.4%)</span></div></td>
+        </tr>
+        
+        <tr class='row-a'>
+          <td><span class='grade-badge grade-a'>A</span></td>
+          <td><a href='https://www.tradingview.com/chart/?symbol=ZBIO' target='_blank' class='ticker-link'>ZBIO</a></td>
+          <td class='co-cell' title="Zenas BioPharma, Inc.">Zenas BioPharma, Inc.</td>
+          <td class='sec-cell'>Health Technology</td>
+          <td>$23.20</td>
+          
+              <td>-16.0%</td>
+              <td>0.1×</td>
+              <td>7,790</td>
+              <td><span class='badge badge-long' title="confirmed — TV -12.4%">✓</span></td>
+              <td><span class='badge badge-short'>SHORT</span></td>
+            
+          <td><div class='tags'><span class='tag'>Huge gap 16.0%</span></div></td>
         </tr>
         
         <tr class=''>
@@ -282,47 +314,63 @@
           <td><a href='https://www.tradingview.com/chart/?symbol=COHR' target='_blank' class='ticker-link'>COHR</a></td>
           <td class='co-cell' title="Coherent Corp.">Coherent Corp.</td>
           <td class='sec-cell'>Electronic Technology</td>
-          <td>$234.96</td>
+          <td>$235.55</td>
           
-              <td>+5.0%</td>
-              <td>0.0×</td>
-              <td>97,731</td>
-              <td><span class='badge badge-long' title="confirmed — TV +5.4%">✓</span></td>
+              <td>+5.2%</td>
+              <td>0.1×</td>
+              <td>159,747</td>
+              <td><span class='badge badge-long' title="confirmed — TV +4.7%">✓</span></td>
               <td><span class='badge badge-long'>LONG</span></td>
             
-          <td><div class='tags'><span class='tag'>Gap 5.0%</span><span class='tag'>Near 52w high (-1.9%)</span></div></td>
+          <td><div class='tags'><span class='tag'>Strong gap 5.3%</span><span class='tag'>Near 52w high (-1.7%)</span></div></td>
         </tr>
         
         <tr class=''>
           <td><span class='grade-badge grade-b'>B</span></td>
-          <td><a href='https://www.tradingview.com/chart/?symbol=KNTK' target='_blank' class='ticker-link'>KNTK</a></td>
-          <td class='co-cell' title="Kinetik Holdings Inc.">Kinetik Holdings Inc.</td>
-          <td class='sec-cell'>Industrial Services</td>
-          <td>$56.24</td>
+          <td><a href='https://www.tradingview.com/chart/?symbol=DRH' target='_blank' class='ticker-link'>DRH</a></td>
+          <td class='co-cell' title="Diamondrock Hospitality Company">Diamondrock Hospitality Company</td>
+          <td class='sec-cell'>Finance</td>
+          <td>$15.00</td>
           
-              <td>-5.9%</td>
-              <td>0.1×</td>
-              <td>29,594</td>
-              <td><span class='badge badge-long' title="confirmed — TV -5.9%">✓</span></td>
+              <td>+3.8%</td>
+              <td>0.0×</td>
+              <td>1,808</td>
+              <td><span class='badge badge-long' title="confirmed — TV +3.8%">✓</span></td>
+              <td><span class='badge badge-long'>LONG</span></td>
+            
+          <td><div class='tags'><span class='tag'>Gap 3.8%</span><span class='tag'>Near 52w high (+2.0%)</span></div></td>
+        </tr>
+        
+        <tr class=''>
+          <td><span class='grade-badge grade-b'>B</span></td>
+          <td><a href='https://www.tradingview.com/chart/?symbol=FROG' target='_blank' class='ticker-link'>FROG</a></td>
+          <td class='co-cell' title="JFrog Ltd.">JFrog Ltd.</td>
+          <td class='sec-cell'>Technology Services</td>
+          <td>$115.00</td>
+          
+              <td>+3.1%</td>
+              <td>0.0×</td>
+              <td>849</td>
+              <td><span class='badge badge-long' title="confirmed — TV +3.1%">✓</span></td>
+              <td><span class='badge badge-long'>LONG</span></td>
+            
+          <td><div class='tags'><span class='tag'>Gap 3.1%</span><span class='tag'>Near 52w high (+0.5%)</span></div></td>
+        </tr>
+        
+        <tr class=''>
+          <td><span class='grade-badge grade-b'>B</span></td>
+          <td><a href='https://www.tradingview.com/chart/?symbol=POM' target='_blank' class='ticker-link'>POM</a></td>
+          <td class='co-cell' title="POMDOCTOR LIMITED">POMDOCTOR LIMITED</td>
+          <td class='sec-cell'>Distribution Services</td>
+          <td>$2.19</td>
+          
+              <td>-29.8%</td>
+              <td>0.8×</td>
+              <td>550,745</td>
+              <td><span class='badge badge-long' title="confirmed — TV -31.1%">✓</span></td>
               <td><span class='badge badge-short'>SHORT</span></td>
             
-          <td><div class='tags'><span class='tag'>Strong gap 5.9%</span></div></td>
-        </tr>
-        
-        <tr class=''>
-          <td><span class='grade-badge grade-b'>B</span></td>
-          <td><a href='https://www.tradingview.com/chart/?symbol=QCOM' target='_blank' class='ticker-link'>QCOM</a></td>
-          <td class='co-cell' title="QUALCOMM Incorporated">QUALCOMM Incorporated</td>
-          <td class='sec-cell'>Electronic Technology</td>
-          <td>$182.10</td>
-          
-              <td>+1.6%</td>
-              <td>0.0×</td>
-              <td>9,033</td>
-              <td><span class='badge badge-long' title="confirmed — TV +1.3%">✓</span></td>
-              <td><span class='badge badge-long'>LONG</span></td>
-            
-          <td><div class='tags'><span class='tag'>Near 52w high (-1.8%)</span></div></td>
+          <td><div class='tags'><span class='tag'>Huge gap 29.8%</span></div></td>
         </tr>
         
         <tr class=''>
@@ -330,15 +378,79 @@
           <td><a href='https://www.tradingview.com/chart/?symbol=RBLX' target='_blank' class='ticker-link'>RBLX</a></td>
           <td class='co-cell' title="Roblox Corporation">Roblox Corporation</td>
           <td class='sec-cell'>Technology Services</td>
-          <td>$59.00</td>
+          <td>$59.32</td>
           
-              <td>+2.8%</td>
+              <td>+3.4%</td>
               <td>0.0×</td>
-              <td>19,244</td>
-              <td><span class='badge badge-long' title="confirmed — TV +2.9%">✓</span></td>
+              <td>41,248</td>
+              <td><span class='badge badge-long' title="confirmed — TV +3.0%">✓</span></td>
               <td><span class='badge badge-long'>LONG</span></td>
             
-          <td><div class='tags'><span class='tag'>Near 52w high (+2.8%)</span></div></td>
+          <td><div class='tags'><span class='tag'>Gap 3.4%</span><span class='tag'>Near 52w high (+3.4%)</span></div></td>
+        </tr>
+        
+        <tr class=''>
+          <td><span class='grade-badge grade-b'>B</span></td>
+          <td><a href='https://www.tradingview.com/chart/?symbol=ASX' target='_blank' class='ticker-link'>ASX</a></td>
+          <td class='co-cell' title="ASE Technology Holding Co., Ltd.">ASE Technology Holding Co., Ltd.</td>
+          <td class='sec-cell'>Electronic Technology</td>
+          <td>$33.28</td>
+          
+              <td>+6.2%</td>
+              <td>0.0×</td>
+              <td>111,366</td>
+              <td><span class='badge badge-long' title="confirmed — TV +6.1%">✓</span></td>
+              <td><span class='badge badge-long'>LONG</span></td>
+            
+          <td><div class='tags'><span class='tag'>Strong gap 6.2%</span></div></td>
+        </tr>
+        
+        <tr class=''>
+          <td><span class='grade-badge grade-b'>B</span></td>
+          <td><a href='https://www.tradingview.com/chart/?symbol=KNTK' target='_blank' class='ticker-link'>KNTK</a></td>
+          <td class='co-cell' title="Kinetik Holdings Inc.">Kinetik Holdings Inc.</td>
+          <td class='sec-cell'>Industrial Services</td>
+          <td>$55.75</td>
+          
+              <td>-6.7%</td>
+              <td>0.1×</td>
+              <td>35,160</td>
+              <td><span class='badge badge-long' title="confirmed — TV -7.6%">✓</span></td>
+              <td><span class='badge badge-short'>SHORT</span></td>
+            
+          <td><div class='tags'><span class='tag'>Strong gap 6.7%</span></div></td>
+        </tr>
+        
+        <tr class=''>
+          <td><span class='grade-badge grade-b'>B</span></td>
+          <td><a href='https://www.tradingview.com/chart/?symbol=LFTO' target='_blank' class='ticker-link'>LFTO</a></td>
+          <td class='co-cell' title="Liftoff Mobile, Inc.">Liftoff Mobile, Inc.</td>
+          <td class='sec-cell'>Technology Services</td>
+          <td>$25.60</td>
+          
+              <td>-2.1%</td>
+              <td>0.1×</td>
+              <td>26,563</td>
+              <td><span class='badge badge-long' title="confirmed — TV -7.3%">✓</span></td>
+              <td><span class='badge badge-short'>SHORT</span></td>
+            
+          <td><div class='tags'><span class='tag'>Near 52w high (-2.1%)</span></div></td>
+        </tr>
+        
+        <tr class=''>
+          <td><span class='grade-badge grade-b'>B</span></td>
+          <td><a href='https://www.tradingview.com/chart/?symbol=QCOM' target='_blank' class='ticker-link'>QCOM</a></td>
+          <td class='co-cell' title="QUALCOMM Incorporated">QUALCOMM Incorporated</td>
+          <td class='sec-cell'>Electronic Technology</td>
+          <td>$182.00</td>
+          
+              <td>+1.5%</td>
+              <td>0.0×</td>
+              <td>15,086</td>
+              <td><span class='badge badge-long' title="confirmed — TV +1.2%">✓</span></td>
+              <td><span class='badge badge-long'>LONG</span></td>
+            
+          <td><div class='tags'><span class='tag'>Near 52w high (-1.8%)</span></div></td>
         </tr>
         
         <tr class=''>
@@ -346,31 +458,31 @@
           <td><a href='https://www.tradingview.com/chart/?symbol=SKHY' target='_blank' class='ticker-link'>SKHY</a></td>
           <td class='co-cell' title="SK hynix Inc.">SK hynix Inc.</td>
           <td class='sec-cell'>Electronic Technology</td>
-          <td>$126.46</td>
+          <td>$127.36</td>
           
-              <td>+5.8%</td>
-              <td>0.1×</td>
-              <td>642,216</td>
-              <td><span class='badge badge-long' title="confirmed — TV +6.6%">✓</span></td>
+              <td>+6.6%</td>
+              <td>0.2×</td>
+              <td>934,329</td>
+              <td><span class='badge badge-long' title="confirmed — TV +5.8%">✓</span></td>
               <td><span class='badge badge-long'>LONG</span></td>
             
-          <td><div class='tags'><span class='tag'>Strong gap 5.8%</span></div></td>
+          <td><div class='tags'><span class='tag'>Strong gap 6.6%</span></div></td>
         </tr>
         
         <tr class=''>
           <td><span class='grade-badge grade-b'>B</span></td>
-          <td><a href='https://www.tradingview.com/chart/?symbol=SMMT' target='_blank' class='ticker-link'>SMMT</a></td>
-          <td class='co-cell' title="Summit Therapeutics Inc.">Summit Therapeutics Inc.</td>
+          <td><a href='https://www.tradingview.com/chart/?symbol=SLS' target='_blank' class='ticker-link'>SLS</a></td>
+          <td class='co-cell' title="SELLAS Life Sciences Group, Inc.">SELLAS Life Sciences Group, Inc.</td>
           <td class='sec-cell'>Health Technology</td>
-          <td>$11.19</td>
+          <td>$14.35</td>
           
-              <td>+5.2%</td>
-              <td>0.0×</td>
-              <td>11,321</td>
-              <td><span class='badge badge-long' title="confirmed — TV +5.2%">✓</span></td>
+              <td>+5.0%</td>
+              <td>0.1×</td>
+              <td>244,084</td>
+              <td><span class='badge badge-long' title="confirmed — TV +4.3%">✓</span></td>
               <td><span class='badge badge-long'>LONG</span></td>
             
-          <td><div class='tags'><span class='tag'>Strong gap 5.2%</span></div></td>
+          <td><div class='tags'><span class='tag'>Strong gap 5.1%</span></div></td>
         </tr>
         
         <tr class=''>
@@ -378,150 +490,38 @@
           <td><a href='https://www.tradingview.com/chart/?symbol=SNDK' target='_blank' class='ticker-link'>SNDK</a></td>
           <td class='co-cell' title="Sandisk Corporation">Sandisk Corporation</td>
           <td class='sec-cell'>Electronic Technology</td>
-          <td>$90.87</td>
+          <td>$92.25</td>
           
-              <td>+6.5%</td>
-              <td>0.1×</td>
-              <td>2,881,786</td>
-              <td><span class='badge badge-long' title="confirmed — TV +7.4%">✓</span></td>
+              <td>+8.1%</td>
+              <td>0.2×</td>
+              <td>4,969,424</td>
+              <td><span class='badge badge-long' title="confirmed — TV +7.3%">✓</span></td>
               <td><span class='badge badge-long'>LONG</span></td>
             
-          <td><div class='tags'><span class='tag'>Strong gap 6.5%</span></div></td>
+          <td><div class='tags'><span class='tag'>Strong gap 8.1%</span></div></td>
         </tr>
         
         <tr class=''>
           <td><span class='grade-badge grade-b'>B</span></td>
-          <td><a href='https://www.tradingview.com/chart/?symbol=SOXL' target='_blank' class='ticker-link'>SOXL</a></td>
-          <td class='co-cell' title="Direxion Daily Semiconductor Bull 3X Shares">Direxion Daily Semiconductor Bull 3X Shares</td>
-          <td class='sec-cell'>ETF · Semiconductors 3x</td>
-          <td>$39.06</td>
-          
-              <td>+6.8%</td>
-              <td><span class='na'>—</span></td>
-              <td>0</td>
-              <td><span class='tag' title="no TV pre-market quote">–</span></td>
-              <td><span class='badge badge-long'>LONG</span></td>
-            
-          <td><div class='tags'><span class='tag'>Strong gap 6.8%</span><span class='tag'>No pre-market volume - gap UNCONFIRMED</span></div></td>
-        </tr>
-        
-        <tr class=''>
-          <td><span class='grade-badge grade-b'>B</span></td>
-          <td><a href='https://www.tradingview.com/chart/?symbol=SOXS' target='_blank' class='ticker-link'>SOXS</a></td>
-          <td class='co-cell' title="Direxion Daily Semiconductor Bear 3X Shares">Direxion Daily Semiconductor Bear 3X Shares</td>
-          <td class='sec-cell'>ETF · Semiconductors -3x</td>
-          <td>$49.77</td>
-          
-              <td>-6.0%</td>
-              <td><span class='na'>—</span></td>
-              <td>0</td>
-              <td><span class='tag' title="no TV pre-market quote">–</span></td>
-              <td><span class='badge badge-short'>SHORT</span></td>
-            
-          <td><div class='tags'><span class='tag'>Strong gap 6.0%</span><span class='tag'>No pre-market volume - gap UNCONFIRMED</span></div></td>
-        </tr>
-        
-        <tr class=''>
-          <td><span class='grade-badge grade-c'>C</span></td>
-          <td><a href='https://www.tradingview.com/chart/?symbol=AAOI' target='_blank' class='ticker-link'>AAOI</a></td>
-          <td class='co-cell' title="Applied Optoelectronics, Inc.">Applied Optoelectronics, Inc.</td>
-          <td class='sec-cell'>Electronic Technology</td>
-          <td>$42.58</td>
-          
-              <td>+4.1%</td>
-              <td>0.1×</td>
-              <td>168,566</td>
-              <td><span class='badge badge-long' title="confirmed — TV +4.3%">✓</span></td>
-              <td><span class='badge badge-long'>LONG</span></td>
-            
-          <td><div class='tags'><span class='tag'>Gap 4.1%</span></div></td>
-        </tr>
-        
-        <tr class=''>
-          <td><span class='grade-badge grade-c'>C</span></td>
-          <td><a href='https://www.tradingview.com/chart/?symbol=AFRM' target='_blank' class='ticker-link'>AFRM</a></td>
-          <td class='co-cell' title="Affirm Holdings, Inc.">Affirm Holdings, Inc.</td>
-          <td class='sec-cell'>Finance</td>
-          <td>$64.13</td>
-          
-              <td>+3.6%</td>
-              <td>0.0×</td>
-              <td>7,208</td>
-              <td><span class='badge badge-long' title="confirmed — TV +3.5%">✓</span></td>
-              <td><span class='badge badge-long'>LONG</span></td>
-            
-          <td><div class='tags'><span class='tag'>Gap 3.7%</span></div></td>
-        </tr>
-        
-        <tr class=''>
-          <td><span class='grade-badge grade-c'>C</span></td>
-          <td><a href='https://www.tradingview.com/chart/?symbol=ALGM' target='_blank' class='ticker-link'>ALGM</a></td>
-          <td class='co-cell' title="Allegro MicroSystems, Inc.">Allegro MicroSystems, Inc.</td>
-          <td class='sec-cell'>Electronic Technology</td>
-          <td>$29.35</td>
-          
-              <td>+3.2%</td>
-              <td>0.0×</td>
-              <td>3,302</td>
-              <td><span class='badge badge-long' title="confirmed — TV +3.6%">✓</span></td>
-              <td><span class='badge badge-long'>LONG</span></td>
-            
-          <td><div class='tags'><span class='tag'>Gap 3.2%</span></div></td>
-        </tr>
-        
-        <tr class=''>
-          <td><span class='grade-badge grade-c'>C</span></td>
-          <td><a href='https://www.tradingview.com/chart/?symbol=ASTS' target='_blank' class='ticker-link'>ASTS</a></td>
-          <td class='co-cell' title="AST SpaceMobile, Inc.">AST SpaceMobile, Inc.</td>
-          <td class='sec-cell'>Communications</td>
-          <td>$27.84</td>
-          
-              <td>+3.7%</td>
-              <td>0.0×</td>
-              <td>149,502</td>
-              <td><span class='badge badge-long' title="confirmed — TV +3.9%">✓</span></td>
-              <td><span class='badge badge-long'>LONG</span></td>
-            
-          <td><div class='tags'><span class='tag'>Gap 3.7%</span></div></td>
-        </tr>
-        
-        <tr class=''>
-          <td><span class='grade-badge grade-c'>C</span></td>
-          <td><a href='https://www.tradingview.com/chart/?symbol=BBOT' target='_blank' class='ticker-link'>BBOT</a></td>
-          <td class='co-cell' title="BridgeBio Oncology Therapeutics, Inc.">BridgeBio Oncology Therapeutics, Inc.</td>
+          <td><a href='https://www.tradingview.com/chart/?symbol=SNDX' target='_blank' class='ticker-link'>SNDX</a></td>
+          <td class='co-cell' title="Syndax Pharmaceuticals, Inc.">Syndax Pharmaceuticals, Inc.</td>
           <td class='sec-cell'>Health Technology</td>
-          <td>$2.14</td>
+          <td>$9.51</td>
           
-              <td>-5.3%</td>
+              <td>-5.2%</td>
               <td>0.0×</td>
-              <td>104</td>
-              <td><span class='badge badge-long' title="confirmed — TV -5.3%">✓</span></td>
+              <td>200</td>
+              <td><span class='badge badge-long' title="confirmed — TV -5.2%">✓</span></td>
               <td><span class='badge badge-short'>SHORT</span></td>
             
-          <td><div class='tags'><span class='tag'>Strong gap 5.3%</span></div></td>
-        </tr>
-        
-        <tr class=''>
-          <td><span class='grade-badge grade-c'>C</span></td>
-          <td><a href='https://www.tradingview.com/chart/?symbol=BE' target='_blank' class='ticker-link'>BE</a></td>
-          <td class='co-cell' title="Bloom Energy Corporation">Bloom Energy Corporation</td>
-          <td class='sec-cell'>Electronic Technology</td>
-          <td>$169.15</td>
-          
-              <td>+3.8%</td>
-              <td>0.0×</td>
-              <td>115,368</td>
-              <td><span class='badge badge-long' title="confirmed — TV +4.3%">✓</span></td>
-              <td><span class='badge badge-long'>LONG</span></td>
-            
-          <td><div class='tags'><span class='tag'>Gap 3.8%</span></div></td>
+          <td><div class='tags'><span class='tag'>Strong gap 5.2%</span></div></td>
         </tr>
         </tbody>
     </table>
     <div class='scan-meta'>
       <span class='fresh fresh-ok'>TODAY</span>
-      Updated: 2026-11-30 07:00:23 ET &bull; 102 stocks scanned &bull;
-      <span class='aplus-count'>0 A+ setups</span>
+      Updated: 2026-11-30 08:00:24 ET &bull; 109 stocks scanned &bull;
+      <span class='aplus-count'>1 A+ setup</span>
     </div>
     </div><div id='tab-opening' class='tab-panel '>
     <div class='cn-wrap'><div class='cn-head'>Sector concentration<span class='cn-sub'>among the 83 names graded A+ or A &mdash; 79 B/C rows excluded</span></div><div class='cn-row cn-hdr'><span class='cn-name'>Sector or ETF exposure</span><span class='cn-track'></span><span class='cn-pct'>Share</span><span class='cn-n'>Names</span></div><div class='cn-row'><span class='cn-name'>Technology Services</span><span class='cn-track'><span class='cn-bar' style='width:17%'></span></span><span class='cn-pct'>17%</span><span class='cn-n'>14</span></div><div class='cn-row'><span class='cn-name'>Electronic Technology</span><span class='cn-track'><span class='cn-bar' style='width:14%'></span></span><span class='cn-pct'>14%</span><span class='cn-n'>12</span></div><div class='cn-row'><span class='cn-name'>Finance</span><span class='cn-track'><span class='cn-bar' style='width:13%'></span></span><span class='cn-pct'>13%</span><span class='cn-n'>11</span></div><div class='cn-row'><span class='cn-name'>Health Technology</span><span class='cn-track'><span class='cn-bar' style='width:7%'></span></span><span class='cn-pct'>7%</span><span class='cn-n'>6</span></div><div class='cn-row'><span class='cn-name'>Retail Trade</span><span class='cn-track'><span class='cn-bar' style='width:7%'></span></span><span class='cn-pct'>7%</span><span class='cn-n'>6</span></div><div class='cn-row'><span class='cn-name'>Non-Energy Minerals</span><span class='cn-track'><span class='cn-bar' style='width:6%'></span></span><span class='cn-pct'>6%</span><span class='cn-n'>5</span></div><div class='cn-warn'>⚠ Correlated A+ setups — <b>4 in Non-Energy Minerals</b> (AEM, B, NEM, WPM); <b>2 in Technology Services</b> (BNAI, RBLX); <b>2 in Retail Trade</b> (BABA, JD). Taking these together is one position at multiple size, not several independent ones.</div></div>
