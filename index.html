@@ -30,6 +30,7 @@ a.card:focus-visible{outline:2px solid var(--cy);outline-offset:3px}
 a.card.canslim{border-left-color:var(--cy)}
 a.card.options{border-left-color:var(--gr)}
 a.card.daytrader{border-left-color:var(--am)}
+a.card.rotation{border-left-color:#a371f7}
 .top{display:flex;justify-content:space-between;align-items:baseline;gap:14px;
      flex-wrap:wrap;margin-bottom:5px}
 .name{font-size:17px;font-weight:700}
@@ -53,7 +54,7 @@ footer{border-top:1px solid var(--b);padding:16px 20px;text-align:center;
   <header>
     <div class="kicker">Automated screeners</div>
     <h1>Market Dashboards</h1>
-    <p>Three screeners, rebuilt and published automatically on their own schedules.
+    <p>Four screeners, rebuilt and published automatically on their own schedules.
        Each card shows the date stamped inside that dashboard, read live — so if a
        run fails, the date below stops advancing rather than silently looking current.</p>
   </header>
@@ -65,6 +66,15 @@ footer{border-top:1px solid var(--b);padding:16px 20px;text-align:center;
       <div class="desc">Daily CANSLIM screen across US, Swiss and 14 European exchanges.
         Seven-criteria scoring, tier grading, and day-in-filter lifecycle tracking.</div>
       <div class="meta">Runs weekdays ~22:30 · <code>run_daily.bat</code></div>
+    </a>
+
+    <a class="card rotation" href="Rotation_Dashboard.html">
+      <div class="top"><span class="name">Sector Rotation + Quality</span>
+        <span class="stamp" data-src="Rotation_Dashboard.html">checking…</span></div>
+      <div class="desc">Where money is rotating when CANSLIM's market test is off: sectors
+        ranked by relative strength and breadth, then the highest-quality leaders inside them.
+        US, Swiss and European markets.</div>
+      <div class="meta">Runs weekdays ~22:30 with CANSLIM · <code>rotation_screen.py</code></div>
     </a>
 
     <a class="card options" href="Options_Dashboard.html">

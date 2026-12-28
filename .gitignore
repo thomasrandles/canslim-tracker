@@ -28,6 +28,7 @@
 !/index.html
 !/CANSLIM_Dashboard.html
 !/Options_Dashboard.html
+!/Rotation_Dashboard.html
 
 # 4 ─ NO source code. This repository publishes dashboards, nothing else.
 #
@@ -62,6 +63,9 @@ session_history.json
 screen_stocks.py
 scan_options.py
 gen_options_html.py
+rotation_screen.py
+gen_rotation_html.py
+rotation_output.json
 run_daily.bat
 run_options_scan.bat
 verify_calendar.py
